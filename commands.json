@@ -1,0 +1,38 @@
+[
+  {
+    "name": "categories",
+    "file": "src/commands/categories.js"
+  },
+  {
+    "name": "delete",
+    "file": "src/commands/delete.js"
+  },
+  {
+    "name": "deletecat",
+    "file": "src/commands/deletecat.js"
+  },
+  {
+    "name": "help",
+    "file": "src/commands/help.js"
+  },
+  {
+    "name": "links",
+    "file": "src/commands/links.js"
+  },
+  {
+    "name": "random",
+    "file": "src/commands/random.js"
+  },
+  {
+    "name": "save",
+    "file": "src/commands/save.js"
+  },
+  {
+    "name": "search",
+    "file": "src/commands/search.js"
+  },
+  {
+    "name": "start",
+    "file": "src/commands/start.js"
+  }
+]

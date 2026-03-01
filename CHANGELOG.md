@@ -1,0 +1,9 @@
+# Changelog
+
+All notable changes to this bot project are recorded here.
+
+## 2026-03-01 13:51:50. UTC
+- Request: Build a Telegram bot called "Link Organizer Bot". Main function: Help users save, organize, and manage links by categories. Features: - Save links into categories - View all categories - View links inside a category - D…
+- Summary: Created a complete grammY Telegram bot project for Link Organizer Bot with MongoDB persistence. Implemented all requested commands (/start, /help, /save, /categories, /links, /random, /delete, /deletecat with inline con…
+- Files: .env.sample, DOCS.md, README.md, package.json, project.json, src/bot.js, src/commands/categories.js, src/commands/delete.js, src/commands/deletecat.js, src/commands/help.js, src/commands/links.js, src/commands/loader.js, src/commands/random.js, src/commands/s…
+
